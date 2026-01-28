@@ -34,7 +34,7 @@ A KDE Plasma 6 panel widget that provides a flexible spacer with a configurable 
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/plasma-spacer-divider.git
+   git clone https://github.com/idityaGE/plasma-spacer-divider.git
    cd plasma-spacer-divider
    ```
 
@@ -51,7 +51,7 @@ A KDE Plasma 6 panel widget that provides a flexible spacer with a configurable 
 ### One-liner Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/plasma-spacer-divider.git && cp -r plasma-spacer-divider/org.kde.plasma.spacerdivider ~/.local/share/plasma/plasmoids/ && plasmashell --replace &
+git clone https://github.com/idityaGE/plasma-spacer-divider.git && cp -r plasma-spacer-divider/org.kde.plasma.spacerdivider ~/.local/share/plasma/plasmoids/ && plasmashell --replace &
 ```
 
 ## Usage
